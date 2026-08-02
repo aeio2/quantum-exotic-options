@@ -1,0 +1,9 @@
+streamlit>=1.30
+numpy
+scipy
+pandas
+yfinance
+plotly
+qiskit==1.2.4
+qiskit-aer==0.15.1
+qiskit-algorithms==0.3.1
